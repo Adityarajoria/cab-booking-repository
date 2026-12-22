@@ -175,29 +175,6 @@ Available upgrades:
 - Add custom report, synopsis, PPT, viva, and screenshots
 - Prepare a complete college submission package
 
-## Contact And Community
-
-For upgrades and customization, contact CSEProjects360:
-
-```txt
-WhatsApp: +91 78914 45668
-Website: CSEProjects360
-```
-
-[Send WhatsApp Message](https://wa.me/917891445668?text=Hello%2C%20I%20want%20to%20upgrade%20my%20student%20project%20with%20a%20unique%20design%20and%20major%20project%20features.)
-
-[Visit CSEProjects360](https://cseprojects360.com)
-
-Scan to message on WhatsApp:
-
-[![WhatsApp QR Code](https://quickchart.io/qr?text=https%3A%2F%2Fwa.me%2F917891445668%3Ftext%3DHello%252C%2520I%2520want%2520to%2520upgrade%2520my%2520student%2520project%2520with%2520a%2520unique%2520design%2520and%2520major%2520project%2520features.&size=180)](https://wa.me/917891445668?text=Hello%2C%20I%20want%20to%20upgrade%20my%20student%20project%20with%20a%20unique%20design%20and%20major%20project%20features.)
-
-Community links:
-
-- WhatsApp Group: request the latest group invite on WhatsApp.
-- WhatsApp Channel: request the latest channel link on WhatsApp.
-- Telegram Group: request the latest group invite on WhatsApp.
-- Telegram Channel: request the latest channel link on WhatsApp.
 
 ## Why Customize?
 
