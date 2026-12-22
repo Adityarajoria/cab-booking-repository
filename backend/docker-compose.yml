@@ -3,14 +3,12 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
-    container_name: ${PROJECT_NAME}-backend
-    env_file:
-      - .env
+    container_name: cab-booking-backend
     environment:
       BACKEND_PORT: 3000
       DB_TYPE: sqlite
     ports:
-      - "${BACKEND_PORT}:3000"
+      - "3000:3000"
     volumes:
       - ./data:/app/data
 
@@ -20,9 +18,9 @@ services:
       context: ../frontend
       dockerfile: Dockerfile
       args:
-        VITE_API_URL: http://localhost:${BACKEND_PORT}/api
-    container_name: ${PROJECT_NAME}-frontend
+        VITE_API_URL: http://localhost:$3000/api
+    container_name: cab-booking-frontend
     depends_on:
       - backend
     ports:
-      - "${FRONTEND_PORT}:80"
+      - "80:80"
